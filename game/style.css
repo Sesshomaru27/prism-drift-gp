@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center;
+  background: radial-gradient(1200px 700px at 50% 20%, #232946, #0b0e1d);
+  font-family: system-ui, sans-serif; color: #e9ecef;
+}
+main { padding: 18px; text-align: center; }
+canvas {
+  width: min(1280px, 96vw); height: auto; border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 3px rgba(255,212,59,.35);
+  background: #2f9e44;
+}
+.help { margin: 14px auto 0; max-width: 900px; color: #ced4da; font-size: 17px; }
+.help b { color: #ffd43b; }
